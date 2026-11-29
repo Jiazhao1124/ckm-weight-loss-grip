@@ -1,0 +1,12 @@
+HHID
+PN
+hrs2006_ka1cadj
+hrs2006_ka1cbios
+hrs2006_kcrpadj
+hrs2006_kcrpimp
+hrs2006_kcyscadj
+hrs2006_kcyscimp
+hrs2006_khdladj
+hrs2006_khdlbios
+hrs2006_ktcadj
+hrs2006_ktcbios

@@ -1,0 +1,12 @@
+HHID
+PN
+hrs2008_la1cbiosadj
+hrs2008_la1cbios
+hrs2008_lcrpadj
+hrs2008_lcrpimp
+hrs2008_lcyscadj
+hrs2008_lcyscimp
+hrs2008_lhdlbiosadj
+hrs2008_lhdlbios
+hrs2008_ltcbiosadj
+hrs2008_ltcbios

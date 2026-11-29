@@ -1,0 +1,11 @@
+idauniq
+elsa6_cfib
+elsa6_chol
+elsa6_fglu
+elsa6_hba1c
+elsa6_hdl
+elsa6_hgb
+elsa6_hscrp
+elsa6_ldl
+elsa6_trig
+elsa6_wbc

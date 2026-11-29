@@ -1,0 +1,35 @@
+=== CKM regression at T1 (stage <=1) and progression (stage 3 from 2) by weight group
+CHARLS {'gain': 0.109, 'loss_cat': 0.141, 'loss_pres': 0.132, 'stable': 0.132} {'gain': 'OR 0.58 (0.41–0.83)', 'loss_pres': 'OR 1.49 (0.96–2.32)', 'loss_cat': 'OR 1.53 (0.99–2.37)'}
+HRS {'gain': 0.036, 'loss_cat': 0.041, 'loss_pres': 0.05, 'stable': 0.059} {'gain': 'OR 0.51 (0.31–0.84)', 'loss_pres': 'OR 1.31 (0.79–2.16)', 'loss_cat': 'OR 1.06 (0.63–1.78)'}
+ELSA {'gain': 0.056, 'loss_cat': 0.092, 'loss_pres': 0.134, 'stable': 0.079} {'gain': 'OR 0.57 (0.33–1.00)', 'loss_pres': 'OR 2.61 (1.50–4.57)', 'loss_cat': 'OR 2.32 (1.08–4.95)'}
+
+=== Incident clinical CVD (stage 4), cause-specific Cox, death competing
+CHARLS N=2967 CVD=660 competing death=268
+  events by grp: {'gain': 112, 'loss_cat': 60, 'loss_pres': 67, 'stable': 421}
+  csHR: {'gain': '1.04 (0.84–1.28)', 'loss_pres': '1.04 (0.80–1.35)', 'loss_cat': '1.01 (0.77–1.33)'}
+  4y CIF CVD: {'stable': 0.196, 'gain': 0.182, 'loss_pres': 0.194, 'loss_cat': 0.19}
+HRS N=3748 CVD=885 competing death=721
+  events by grp: {'gain': 147, 'loss_cat': 115, 'loss_pres': 116, 'stable': 507}
+  csHR: {'gain': '1.09 (0.91–1.32)', 'loss_pres': '0.99 (0.81–1.21)', 'loss_cat': '0.93 (0.76–1.15)'}
+  4y CIF CVD: {'stable': 0.125, 'gain': 0.113, 'loss_pres': 0.133, 'loss_cat': 0.139}
+ELSA N=2189 CVD=180 competing death=44
+  events by grp: {'gain': 28, 'loss_cat': 17, 'loss_pres': 21, 'stable': 114}
+  csHR: {'gain': '1.06 (0.70–1.62)', 'loss_pres': '1.21 (0.75–1.95)', 'loss_cat': '1.18 (0.70–1.99)'}
+  4y CIF CVD: {'stable': 0.083, 'gain': 0.082, 'loss_pres': 0.114, 'loss_cat': 0.12}
+  pooled csHR: {'gain': '1.07 (0.94–1.22) I2=0%', 'loss_pres': '1.03 (0.88–1.20) I2=0%', 'loss_cat': '0.98 (0.84–1.15) I2=0%'}
+
+=== Continuous: per 5% weight loss, effect modification by grip change (death)
+CHARLS
+           exp(coef)      p
+covariate                  
+wloss5         1.445  0.000
+wgain5         0.984  0.823
+gripdec10      1.069  0.150
+int            1.014  0.632
+HRS
+           exp(coef)      p
+covariate                  
+wloss5         1.224  0.000
+wgain5         1.095  0.076
+gripdec10      1.128  0.002
+int            1.019  0.336

@@ -1,0 +1,12 @@
+HHID
+PN
+hrs2012_na1cadj
+hrs2012_na1cuw
+hrs2012_ncrpadj
+hrs2012_ncrpuw
+hrs2012_ncyscadj
+hrs2012_ncyscuw
+hrs2012_nhdladj
+hrs2012_nhdluw
+hrs2012_ntcadj
+hrs2012_ntcuw

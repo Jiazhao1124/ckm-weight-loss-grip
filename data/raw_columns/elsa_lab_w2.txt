@@ -1,0 +1,10 @@
+idauniq
+elsa2_cfib
+elsa2_chol
+elsa2_fglu
+elsa2_hba1c
+elsa2_hdl
+elsa2_hgb
+elsa2_hscrp
+elsa2_ldl
+elsa2_trig

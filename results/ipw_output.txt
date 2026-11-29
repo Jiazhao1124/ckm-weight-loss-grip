@@ -1,0 +1,13 @@
+CHARLS: eligible 3567, complete 2968 (83%), deaths 298, w range 0.33-2.33, max SMD 0.50 -> 0.14
+   IPW HR : {'gain': '0.83 (0.58–1.20)', 'loss_pres': '2.09 (1.49–2.94)', 'loss_cat': '1.91 (1.32–2.76)'}
+   DR  HR : {'gain': '0.83 (0.57–1.21)', 'loss_pres': '2.06 (1.47–2.87)', 'loss_cat': '2.11 (1.46–3.03)'}
+HRS: eligible 4370, complete 3748 (86%), deaths 936, w range 0.46-2.18, max SMD 0.42 -> 0.06
+   IPW HR : {'gain': '0.94 (0.76–1.17)', 'loss_pres': '1.31 (1.08–1.59)', 'loss_cat': '1.77 (1.47–2.13)'}
+   DR  HR : {'gain': '1.01 (0.81–1.27)', 'loss_pres': '1.30 (1.06–1.59)', 'loss_cat': '1.82 (1.53–2.17)'}
+ELSA: eligible 2473, complete 2202 (89%), deaths 45, w range 0.38-2.15, max SMD 0.55 -> 0.11
+   IPW HR : {'gain': '2.15 (0.93–4.97)', 'loss_pres': '1.45 (0.53–4.02)', 'loss_cat': '4.45 (1.94–10.22)'}
+   DR  HR : {'gain': '2.34 (1.03–5.30)', 'loss_pres': '1.45 (0.54–3.94)', 'loss_cat': '4.42 (1.86–10.53)'}
+pooled IPW: {'gain': '1.00 (0.72–1.39) I2=52%', 'loss_pres': '1.59 (1.10–2.30) I2=63%', 'loss_cat': '2.05 (1.46–2.86) I2=56%'}
+pooled IPW CHARLS+HRS: {'gain': '0.91 (0.76–1.10) I2=0%', 'loss_pres': '1.62 (1.03–2.55) I2=82%', 'loss_cat': '1.79 (1.52–2.12) I2=0%'}
+pooled DR: {'gain': '1.07 (0.74–1.55) I2=60%', 'loss_pres': '1.58 (1.10–2.27) I2=62%', 'loss_cat': '2.11 (1.54–2.88) I2=52%'}
+pooled DR CHARLS+HRS: {'gain': '0.96 (0.79–1.17) I2=0%', 'loss_pres': '1.60 (1.03–2.51) I2=81%', 'loss_cat': '1.87 (1.60–2.19) I2=0%'}

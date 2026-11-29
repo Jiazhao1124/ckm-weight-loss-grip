@@ -1,0 +1,11 @@
+idauniq
+elsa4_cfib
+elsa4_chol
+elsa4_fglu
+elsa4_hba1c
+elsa4_hdl
+elsa4_hgb
+elsa4_hscrp
+elsa4_ldl
+elsa4_trig
+elsa4_wbc

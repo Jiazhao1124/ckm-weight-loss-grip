@@ -1,0 +1,31 @@
+cohort,var,after_gain,after_loss_cat,after_loss_pres,before_gain,before_loss_cat,before_loss_pres
+CHARLS,Age,0.03,0.02,0.02,0.02,0.28,0.08
+CHARLS,Male sex,0.01,0.01,0.06,0.05,0.21,0.13
+CHARLS,Secondary education or higher,0.02,0.04,0.0,0.06,0.07,0.02
+CHARLS,Current smoking,0.03,0.01,0.02,0.02,0.14,0.07
+CHARLS,BMI,0.05,0.03,0.02,0.39,0.11,0.14
+CHARLS,Systolic BP,0.01,0.02,0.04,0.06,0.22,0.1
+CHARLS,HbA1c,0.07,0.06,0.02,0.1,0.16,0.31
+CHARLS,Diabetes,0.08,0.03,0.03,0.2,0.18,0.28
+CHARLS,CKM stage 3,0.03,0.01,0.01,0.0,0.12,0.11
+CHARLS,Grip strength (z-score),0.01,0.07,0.14,0.0,0.18,0.5
+HRS,Age,0.06,0.0,0.01,0.25,0.42,0.18
+HRS,Male sex,0.02,0.0,0.01,0.12,0.09,0.14
+HRS,Secondary education or higher,0.01,0.0,0.0,0.01,0.19,0.02
+HRS,Current smoking,0.0,0.05,0.01,0.13,0.09,0.12
+HRS,BMI,0.02,0.03,0.03,0.09,0.11,0.18
+HRS,Systolic BP,0.04,0.02,0.01,0.11,0.07,0.07
+HRS,HbA1c,0.01,0.01,0.01,0.01,0.15,0.14
+HRS,Diabetes,0.01,0.03,0.0,0.03,0.15,0.16
+HRS,CKM stage 3,0.01,0.01,0.01,0.01,0.22,0.18
+HRS,Grip strength (z-score),0.04,0.03,0.01,0.02,0.11,0.36
+ELSA,Age,0.01,0.11,0.03,0.21,0.55,0.09
+ELSA,Male sex,0.01,0.09,0.03,0.26,0.42,0.1
+ELSA,Secondary education or higher,0.01,0.01,0.01,0.08,0.27,0.17
+ELSA,Current smoking,0.02,0.01,0.03,0.14,0.0,0.18
+ELSA,BMI,0.03,0.01,0.03,0.05,0.14,0.16
+ELSA,Systolic BP,0.0,0.08,0.02,0.23,0.13,0.1
+ELSA,HbA1c,0.0,0.02,0.02,0.04,0.3,0.24
+ELSA,Diabetes,0.02,0.04,0.01,0.04,0.25,0.2
+ELSA,CKM stage 3,0.01,0.03,0.02,0.07,0.18,0.07
+ELSA,Grip strength (z-score),0.01,0.05,0.08,0.16,0.17,0.45

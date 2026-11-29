@@ -1,0 +1,12 @@
+HHID
+PN
+hrs2010_ma1cadj
+hrs2010_ma1cher
+hrs2010_mcrpadj
+hrs2010_mcrpuw
+hrs2010_mcyscadj
+hrs2010_mcyscuw
+hrs2010_mhdladj
+hrs2010_mhdlher
+hrs2010_mtcadj
+hrs2010_mtcher
