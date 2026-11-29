@@ -1,0 +1,7 @@
+# Participant-level data are not shared (see data/README.md)
+raw/
+derived/
+__pycache__/
+*.pyc
+Rplots.pdf
+.Rhistory

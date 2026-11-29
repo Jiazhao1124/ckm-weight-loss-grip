@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "Weight loss, grip strength decline and mortality in older adults with cardiovascular-kidney-metabolic syndrome: analysis code"
+authors:
+  - family-names: Jing
+    given-names: Saisai
+  - family-names: Wen
+    given-names: Lutong
+  - family-names: Wang
+    given-names: Chao
+  - family-names: Xiao
+    given-names: Jiajia
+  - family-names: Di
+    given-names: Yupeng
+  - family-names: E
+    given-names: Tianyu
+  - family-names: Song
+    given-names: Jiazhao
+license: MIT
+repository-code: "https://github.com/Jiazhao1124/ckm-weight-loss-grip"
+date-released: 2026-11-29
